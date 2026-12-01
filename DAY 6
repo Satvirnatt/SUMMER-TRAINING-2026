@@ -1,0 +1,7 @@
+On Day 6 The topic is IP Addressing
+Today I assisted the IT infrastructure team in auditing and updating documentation for the company’s internal IPv4 addressing scheme. 
+I learned how the organization utilizes private RFC 1918 IP ranges (such as 10.x.x.x and 192.168.x.x) and divides them into multiple logical subnets using Classless Inter-Domain Routing (CIDR) notation.
+My mentor walked me through how they allocate specific IP ranges for employee workstations, network printers, VoIP phones, guest Wi-Fi, and production servers to keep broadcast domains small and manageable.
+I also practiced calculating network IDs, broadcast addresses, and usable host ranges from subnet masks, verifying my manual calculations against the company’s IP Address Management (IPAM) spreadsheet.
+A major highlight of the day was observing how Network Address Translation (NAT) and Port Address Translation (PAT) are configured on the perimeter firewall.
+Seeing how hundreds of internal private IP addresses seamlessly share a small pool of public IP addresses to access the internet tied together everything I had learned about logical addressing.
